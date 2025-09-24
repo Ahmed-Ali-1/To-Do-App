@@ -9,20 +9,20 @@
 </head>
 
 <body>
-
     <div class="container">
         <div class="todo-app">
-            <h2>To-Do-App</h2>
+            <h2>To-Do-List-App</h2>
             <div class="row">
-                <input type="text" name="" id="input-Box" placeholder="Add your text">
-                <button onclick="addTask()">Add</button>
+                <input type="text" name="" id="input" placeholder="Add your text" autofocus>
+                <button id="addBtn" onclick="addTodo()">ADD</button>
+                <button id="editBtn" onclick="editTodoLi()">EDIT</button>
             </div>
-            <ul id="list-container">
+            <ul id="output">
 
             </ul>
         </div>
-
     </div>
+
 
     <script src="app.js"></script>
 </body>
