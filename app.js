@@ -8,7 +8,16 @@ function addTodo() {
     var li = document.createElement("li");
     var counter = ul.childElementCount;
 
-    li.innerHTML = "<div class='outputLi'>" + input.value + "<div><button onclick='editTodo(" + counter + ")'>Edit</button><button onclick='deleteTodo(" + counter + ")'>Delete</button></div></div>"
+
+    // li.innerHTML = "<div class='outputLi'>" + input.value + "<div><button onclick='editTodo(" + counter + ")'>Edit</button><button onclick='deleteTodo(" + counter + ")'>Delete</button></div></div>"
+
+
+    li.innerHTML = "<div class='outputLi'>"
+      + input.value
+      + "<div><button onclick='editTodo(" + counter + ")'><i class='fa-solid fa-pen-to-square'></i></button>"
+      + "<button onclick='deleteTodo(" + counter + ")'><i class='fa-solid fa-trash'></i></button></div></div>";
+
+
     li.setAttribute("id", counter)
     ul.appendChild(li)
     input.value = ""
